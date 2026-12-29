@@ -1,0 +1,21 @@
+{
+  "repo_key": "healthcare",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-ai-healthcare-biotech",
+  "repo_url": "https://github.com/RosenFFF/awesome-ai-healthcare-biotech",
+  "pages_url": "https://rosenfff.github.io/awesome-ai-healthcare-biotech/",
+  "title": "Awesome AI Healthcare, Clinical Research & Biotech Skills",
+  "subtitle": "医疗临床科研、生物医药与数字健康 AI 全景库：循证医学综述、临床试验匹配、SCI 生物统计、医学影像病理、生信单细胞、AI 制药、FHIR 电子病历与专科诊所随访",
+  "github_description": "医疗临床科研、生物医药与数字健康 AI 全景知识库：PubMed 循证综述、临床试验匹配、医学 SCI 生存统计、MONAI 医学影像、单细胞生信、AlphaFold/RDKit AI 制药、FHIR 开源 EMR 与诊所随访（含可视化门户与定时更新）",
+  "topics": [
+    "healthcare-ai",
+    "bioinformatics",
+    "clinical-research",
+    "drug-discovery",
+    "medical-imaging",
+    "fhir",
+    "biotech",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    C[\"01 临床科研与统计<br>PubMed 综述 / 临床试验 / SCI统计\"] --> B[\"02 影像、生信与制药<br>MONAI 影像 / 单细胞 / AI制药\"] --> H[\"03 医院系统与药械注册<br>FHIR EMR / AI写病历 / FDA申报\"] --> P[\"04 专科随访与隐私变现<br>口腔医美随访 / HIPAA脱敏\"]"
+}

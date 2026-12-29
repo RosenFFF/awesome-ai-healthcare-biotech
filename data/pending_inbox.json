@@ -1,0 +1,20 @@
+{
+  "last_scan_at": "2026-12-29T10:17:56Z",
+  "reserved_slots": [
+    {
+      "slot_id": "MED-01",
+      "category": "biostatistics-survival-sci",
+      "topic": "临床公共数据库（CHARLS / UK Biobank / SEER）标准化数据清洗脚本集",
+      "status": "待补充",
+      "notes": "预留高分临床回顾性研究常用数据库入门指南"
+    },
+    {
+      "slot_id": "MED-02",
+      "category": "fda-nmpa-pharmacovigilance",
+      "topic": "AI 医疗器械软件（SaMD）国内外注册分类与审评要点汇编",
+      "status": "待补充",
+      "notes": "整理 FDA AI/ML SaMD 与国内三类软件注册公开指南"
+    }
+  ],
+  "auto_discovered": []
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Medical AI & Clinical LLMs",
+    "query": "clinical llm OR medical agent fhir pubmed stars:>100 pushed:>2025-06-01",
+    "target_category": "medical-llms-ai-scribe"
+  },
+  {
+    "label": "Bioinformatics & Drug Discovery",
+    "query": "single cell python OR protein structure drug discovery ai stars:>150 pushed:>2025-06-01",
+    "target_category": "ai-drug-discovery-proteins"
+  },
+  {
+    "label": "Medical Imaging & Segmentation",
+    "query": "medical image segmentation monai dicom stars:>150 pushed:>2025-06-01",
+    "target_category": "medical-imaging-pathology"
+  }
+]
